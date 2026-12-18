@@ -50,6 +50,10 @@ pytest
 python -m interview_coach.cli
 ```
 
+## Practice workspace
+
+Edit `solutions/two_sum.py` and implement `solve(nums, target)`. Return the matching indices in ascending order. The exercise is intentionally unfinished; the workspace smoke test is not a full solution grade. CLI execution is the next milestone.
+
 ## Roadmap
 
 See `docs/ROADMAP.md`.

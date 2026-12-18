@@ -9,7 +9,7 @@
 - [x] Starter problem bank
 - [x] Local solution runner
 - [x] Unit tests
-- [ ] Student solution workspace
+- [x] Student solution workspace
 - [ ] CLI command to select and run a problem
 - [ ] Add 8–10 core DSA problems
 - [ ] Record time/space complexity notes
